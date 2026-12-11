@@ -34,7 +34,7 @@ references,
 2. double-linked lists
 - O(1) removal by passed object address (impossible by **+single), AND again 
 zero 
-  special cases for head/tail:
+  special cases for head/tail (due to dummy node):
   p->next->prev = p->prev;
   p->prev->next = p->next;
 - for almost all serious data structures in kernel I use similar double-linked 
