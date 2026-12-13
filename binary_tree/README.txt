@@ -28,6 +28,11 @@ example, like this:
 		}
 	}
  nlevel ensures not touching nodes added for the next level.
+- finding LCA: 1) DFS recursion returning true when value is found in subtree,
+  with LCA being the (only) node so that recursion returned true from its left AND its right
+  child (or all children for M-ary tree) 
+  or 
+  2) 2-pointer algorithm for binary tree where each node has additional parent pointer
 
 2. converting between DS
 - serializing and deserializing the tree -- is based on divide-and-conquer 
