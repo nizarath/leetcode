@@ -32,7 +32,8 @@ int **leetcode_fun(int *input, int n, int *nret, int **n_col)
 2. two sum algorithms -- instead of trivial O(N^2), array is sorted and two
  pointers approach each other, giving O(NlogN).
 Three sum is done by O(N^2logN) by looping and calling two_sum which can be 
-improved by hashing but is surprisingly enough for all leetcode test cases.
+improved by hashing but is surprisingly enough for all leetcode test cases
+(probably aiming just to filter out O(N^3) solutions).
 
 3. slow/fast pointers (see finding middle or cycle in linked list) also 
   appear in 287 for fast finding of duplicates treating values as indexes.
