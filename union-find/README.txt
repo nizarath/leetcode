@@ -32,7 +32,7 @@ static int find_root(int *id, int i)
         return i;
 }
 
-bool leet_code_task(int n, int **edges, int nedges, int *nedges_col)
+ret_type leet_code_task(int n, int **edges, int nedges, int *nedges_col)
 {
         int *id = malloc(n * sizeof(int));
         int *sz = malloc(n * sizeof(int));
